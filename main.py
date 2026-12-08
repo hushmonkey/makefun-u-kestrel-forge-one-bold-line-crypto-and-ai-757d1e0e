@@ -13,3 +13,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# revision: README documents ENTRY_OUT override; entry line byte-identical
